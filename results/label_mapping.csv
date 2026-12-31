@@ -1,0 +1,10 @@
+﻿细粒度标签,所属高层类别,训练集样本数
+Explicit,Clear Reply,1052
+Implicit,Ambivalent,488
+General,Ambivalent,386
+Partial/half-answer,Ambivalent,79
+Dodging,Ambivalent,706
+Deflection,Ambivalent,381
+Declining to answer,Clear Non-Reply,145
+Claims ignorance,Clear Non-Reply,119
+Clarification,Clear Non-Reply,92

@@ -1,0 +1,9 @@
+[
+  {
+    "stage": "s0",
+    "setting": "S0 目标域地板",
+    "macro_f1": 0.4022,
+    "accuracy": 0.6727,
+    "refuse_f1": 0.0
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "model": "majority",
+  "split": "test",
+  "n": 308,
+  "accuracy": 0.6688311688311688,
+  "macro_precision": 0.22294372294372292,
+  "macro_recall": 0.3333333333333333,
+  "macro_f1": 0.26718547341115434,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 79
+    },
+    "Ambivalent": {
+      "precision": 0.6688,
+      "recall": 1.0,
+      "f1": 0.8016,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      79,
+      0
+    ],
+    [
+      0,
+      206,
+      0
+    ],
+    [
+      0,
+      23,
+      0
+    ]
+  ],
+  "runtime_sec": null,
+  "created_at": "2026-12-06T15:10:54",
+  "display_name": "多数类基线（全猜 Ambivalent）"
+}

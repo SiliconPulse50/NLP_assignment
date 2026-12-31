@@ -1,0 +1,23 @@
+[
+  {
+    "frac": 0.1,
+    "train_size": 800,
+    "macro_f1": 0.859,
+    "accuracy": 0.8669,
+    "refuse_f1": 0.8259
+  },
+  {
+    "frac": 0.3,
+    "train_size": 2400,
+    "macro_f1": 0.8727,
+    "accuracy": 0.8808,
+    "refuse_f1": 0.8405
+  },
+  {
+    "frac": 1.0,
+    "train_size": 8000,
+    "macro_f1": 0.8894,
+    "accuracy": 0.8971,
+    "refuse_f1": 0.8603
+  }
+]

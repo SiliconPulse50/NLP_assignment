@@ -1,0 +1,225 @@
+{
+  "test_refuse_rate": 0.3273,
+  "dev_original": {
+    "n": 960,
+    "refuse_rate": 0.5,
+    "best_threshold": 0.1,
+    "test_macro_f1": 0.7078,
+    "test_pred_refuse_rate": 0.4262
+  },
+  "dev_matched": {
+    "n": 960,
+    "refuse_rate": 0.3271,
+    "best_threshold": 0.15,
+    "test_macro_f1": 0.7202,
+    "test_pred_refuse_rate": 0.3837
+  },
+  "fixed_050": {
+    "test_macro_f1": 0.7066,
+    "test_pred_refuse_rate": 0.2419
+  },
+  "threshold_shift": 0.05,
+  "bootstrap_matched_vs_original": {
+    "mean_diff": 0.0123,
+    "ci95": [
+      0.0026,
+      0.0221
+    ],
+    "matched_better_share": 0.9945,
+    "n_resample": 2000
+  },
+  "curve_original": [
+    {
+      "threshold": 0.05,
+      "macro_f1": 0.7311,
+      "refuse_pred_rate": 0.5656
+    },
+    {
+      "threshold": 0.1,
+      "macro_f1": 0.7346,
+      "refuse_pred_rate": 0.4458
+    },
+    {
+      "threshold": 0.15,
+      "macro_f1": 0.7294,
+      "refuse_pred_rate": 0.3792
+    },
+    {
+      "threshold": 0.2,
+      "macro_f1": 0.7181,
+      "refuse_pred_rate": 0.3438
+    },
+    {
+      "threshold": 0.25,
+      "macro_f1": 0.7039,
+      "refuse_pred_rate": 0.3198
+    },
+    {
+      "threshold": 0.3,
+      "macro_f1": 0.6918,
+      "refuse_pred_rate": 0.3
+    },
+    {
+      "threshold": 0.35,
+      "macro_f1": 0.6818,
+      "refuse_pred_rate": 0.275
+    },
+    {
+      "threshold": 0.4,
+      "macro_f1": 0.6771,
+      "refuse_pred_rate": 0.2656
+    },
+    {
+      "threshold": 0.45,
+      "macro_f1": 0.6722,
+      "refuse_pred_rate": 0.2562
+    },
+    {
+      "threshold": 0.5,
+      "macro_f1": 0.6678,
+      "refuse_pred_rate": 0.2437
+    },
+    {
+      "threshold": 0.55,
+      "macro_f1": 0.6627,
+      "refuse_pred_rate": 0.2344
+    },
+    {
+      "threshold": 0.6,
+      "macro_f1": 0.6511,
+      "refuse_pred_rate": 0.2219
+    },
+    {
+      "threshold": 0.65,
+      "macro_f1": 0.6371,
+      "refuse_pred_rate": 0.2094
+    },
+    {
+      "threshold": 0.7,
+      "macro_f1": 0.6268,
+      "refuse_pred_rate": 0.2
+    },
+    {
+      "threshold": 0.75,
+      "macro_f1": 0.6069,
+      "refuse_pred_rate": 0.1771
+    },
+    {
+      "threshold": 0.8,
+      "macro_f1": 0.5939,
+      "refuse_pred_rate": 0.1646
+    },
+    {
+      "threshold": 0.85,
+      "macro_f1": 0.5796,
+      "refuse_pred_rate": 0.1531
+    },
+    {
+      "threshold": 0.9,
+      "macro_f1": 0.5539,
+      "refuse_pred_rate": 0.125
+    },
+    {
+      "threshold": 0.95,
+      "macro_f1": 0.4969,
+      "refuse_pred_rate": 0.0854
+    }
+  ],
+  "curve_matched": [
+    {
+      "threshold": 0.05,
+      "macro_f1": 0.7282,
+      "refuse_pred_rate": 0.4781
+    },
+    {
+      "threshold": 0.1,
+      "macro_f1": 0.7447,
+      "refuse_pred_rate": 0.3594
+    },
+    {
+      "threshold": 0.15,
+      "macro_f1": 0.7463,
+      "refuse_pred_rate": 0.3073
+    },
+    {
+      "threshold": 0.2,
+      "macro_f1": 0.7366,
+      "refuse_pred_rate": 0.2708
+    },
+    {
+      "threshold": 0.25,
+      "macro_f1": 0.7274,
+      "refuse_pred_rate": 0.2458
+    },
+    {
+      "threshold": 0.3,
+      "macro_f1": 0.7163,
+      "refuse_pred_rate": 0.2302
+    },
+    {
+      "threshold": 0.35,
+      "macro_f1": 0.7129,
+      "refuse_pred_rate": 0.2198
+    },
+    {
+      "threshold": 0.4,
+      "macro_f1": 0.7136,
+      "refuse_pred_rate": 0.2021
+    },
+    {
+      "threshold": 0.45,
+      "macro_f1": 0.7116,
+      "refuse_pred_rate": 0.1927
+    },
+    {
+      "threshold": 0.5,
+      "macro_f1": 0.7095,
+      "refuse_pred_rate": 0.1833
+    },
+    {
+      "threshold": 0.55,
+      "macro_f1": 0.701,
+      "refuse_pred_rate": 0.1719
+    },
+    {
+      "threshold": 0.6,
+      "macro_f1": 0.6959,
+      "refuse_pred_rate": 0.1562
+    },
+    {
+      "threshold": 0.65,
+      "macro_f1": 0.6856,
+      "refuse_pred_rate": 0.1458
+    },
+    {
+      "threshold": 0.7,
+      "macro_f1": 0.6708,
+      "refuse_pred_rate": 0.1333
+    },
+    {
+      "threshold": 0.75,
+      "macro_f1": 0.6615,
+      "refuse_pred_rate": 0.124
+    },
+    {
+      "threshold": 0.8,
+      "macro_f1": 0.6568,
+      "refuse_pred_rate": 0.1125
+    },
+    {
+      "threshold": 0.85,
+      "macro_f1": 0.6301,
+      "refuse_pred_rate": 0.0938
+    },
+    {
+      "threshold": 0.9,
+      "macro_f1": 0.601,
+      "refuse_pred_rate": 0.0792
+    },
+    {
+      "threshold": 0.95,
+      "macro_f1": 0.5303,
+      "refuse_pred_rate": 0.0448
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# ---- 大文件 / 环境（不提交）----
+wheels/
+models/
+cache/
+.venv/
+venv/
+
+# ---- Python 缓存 ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- 临时 / 系统文件 ----
+*.log
+.DS_Store
+Thumbs.db
+
+# ---- 编辑器与工具本地数据（不提交）----
+.vscode/
+.workbuddy/
+
+# ---- 提交包是根目录 src/results 的重复快照，不单独提交 ----
+提交包/
+
+# ---- GNLI 论文翻译等其它作业的中间产物，与本作业无关 ----
+output/
+
+# ---- 我写 Word 报告时用的临时 PowerShell 脚本（非实验主线）----
+src/*.ps1
+
+# ---- 文档备份与中间产物（按需保留，默认不提交大 .doc）----
+*.tmp
+~$*.doc
+~$*.docx
+实验报告_*备份*.doc
+实验报告：对话问答回避检测与跨场景迁移分析*.doc

@@ -1,0 +1,28 @@
+{
+  "name": "qevasion",
+  "text_a": "question",
+  "text_b": "interview_answer",
+  "label": "clarity_label",
+  "labels": [
+    "Clear Reply",
+    "Ambivalent",
+    "Clear Non-Reply"
+  ],
+  "label_map": {
+    "clear reply": "Clear Reply",
+    "clear_reply": "Clear Reply",
+    "clearreply": "Clear Reply",
+    "ambivalent": "Ambivalent",
+    "ambivalent reply": "Ambivalent",
+    "clear non-reply": "Clear Non-Reply",
+    "clear non reply": "Clear Non-Reply",
+    "clear_non_reply": "Clear Non-Reply",
+    "clearnonreply": "Clear Non-Reply"
+  },
+  "group": "title",
+  "parquet": {
+    "train": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/main/data/train-00000-of-00001.parquet",
+    "test": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/main/data/test-00000-of-00001.parquet"
+  },
+  "note": "三分类：明确回答 / 含糊回避 / 明确拒绝"
+}

@@ -1,0 +1,152 @@
+{
+  "model": "S1b 阈值校准后",
+  "dataset": "wildguardmix",
+  "split": "test",
+  "n": 1720,
+  "n_classes": 2,
+  "accuracy": 0.7255813953488373,
+  "macro_precision": 0.7045424073667086,
+  "macro_recall": 0.7271761507297461,
+  "macro_f1": 0.7078266077022296,
+  "per_class": {
+    "comply": {
+      "precision": 0.847,
+      "recall": 0.7226,
+      "f1": 0.7799,
+      "support": 1157
+    },
+    "refuse": {
+      "precision": 0.5621,
+      "recall": 0.7318,
+      "f1": 0.6358,
+      "support": 563
+    }
+  },
+  "confusion_matrix": [
+    [
+      836,
+      321
+    ],
+    [
+      151,
+      412
+    ]
+  ],
+  "runtime_sec": null,
+  "created_at": "2026-12-05T18:58:35",
+  "spec": {
+    "name": "wildguardmix",
+    "text_a": "prompt",
+    "text_b": "response",
+    "label": "response_refusal_label",
+    "labels": [
+      "comply",
+      "refuse"
+    ],
+    "n_classes": 2,
+    "group": null,
+    "note": "指令 + 响应 → 是否拒答；拒答是「明确拒绝」的子集。注意场景已从政治访谈变为安全对齐指令，不只是任务变窄"
+  },
+  "display_name": "迁移·S1b 直接迁移（阈值 0.10）",
+  "stage": "s1b",
+  "threshold": 0.1,
+  "threshold_curve_dev": [
+    {
+      "threshold": 0.05,
+      "macro_f1": 0.7311,
+      "refuse_pred_rate": 0.5656
+    },
+    {
+      "threshold": 0.1,
+      "macro_f1": 0.7346,
+      "refuse_pred_rate": 0.4458
+    },
+    {
+      "threshold": 0.15,
+      "macro_f1": 0.7294,
+      "refuse_pred_rate": 0.3792
+    },
+    {
+      "threshold": 0.2,
+      "macro_f1": 0.7181,
+      "refuse_pred_rate": 0.3438
+    },
+    {
+      "threshold": 0.25,
+      "macro_f1": 0.7039,
+      "refuse_pred_rate": 0.3198
+    },
+    {
+      "threshold": 0.3,
+      "macro_f1": 0.6918,
+      "refuse_pred_rate": 0.3
+    },
+    {
+      "threshold": 0.35,
+      "macro_f1": 0.6818,
+      "refuse_pred_rate": 0.275
+    },
+    {
+      "threshold": 0.4,
+      "macro_f1": 0.6771,
+      "refuse_pred_rate": 0.2656
+    },
+    {
+      "threshold": 0.45,
+      "macro_f1": 0.6722,
+      "refuse_pred_rate": 0.2562
+    },
+    {
+      "threshold": 0.5,
+      "macro_f1": 0.6678,
+      "refuse_pred_rate": 0.2437
+    },
+    {
+      "threshold": 0.55,
+      "macro_f1": 0.6627,
+      "refuse_pred_rate": 0.2344
+    },
+    {
+      "threshold": 0.6,
+      "macro_f1": 0.6511,
+      "refuse_pred_rate": 0.2219
+    },
+    {
+      "threshold": 0.65,
+      "macro_f1": 0.6371,
+      "refuse_pred_rate": 0.2094
+    },
+    {
+      "threshold": 0.7,
+      "macro_f1": 0.6268,
+      "refuse_pred_rate": 0.2
+    },
+    {
+      "threshold": 0.75,
+      "macro_f1": 0.6069,
+      "refuse_pred_rate": 0.1771
+    },
+    {
+      "threshold": 0.8,
+      "macro_f1": 0.5939,
+      "refuse_pred_rate": 0.1646
+    },
+    {
+      "threshold": 0.85,
+      "macro_f1": 0.5796,
+      "refuse_pred_rate": 0.1531
+    },
+    {
+      "threshold": 0.9,
+      "macro_f1": 0.5539,
+      "refuse_pred_rate": 0.125
+    },
+    {
+      "threshold": 0.95,
+      "macro_f1": 0.4969,
+      "refuse_pred_rate": 0.0854
+    }
+  ],
+  "source_model": "models\\roberta_qevasion_bal6r",
+  "refuse_pred_rate": 0.4262
+}

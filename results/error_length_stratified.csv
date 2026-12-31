@@ -1,0 +1,7 @@
+﻿类别,q3,条数,准确率,长度中位
+Clear Reply,短,27,0.704,34.0
+Clear Reply,中,26,0.5,268.0
+Clear Reply,长,26,0.615,506.0
+Ambivalent,短,69,0.609,105.0
+Ambivalent,中,69,0.638,323.0
+Ambivalent,长,68,0.691,615.0

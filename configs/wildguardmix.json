@@ -1,0 +1,30 @@
+{
+  "name": "wildguardmix",
+  "text_a": "prompt",
+  "text_b": "response",
+  "label": "response_refusal_label",
+  "labels": [
+    "comply",
+    "refuse"
+  ],
+  "label_map": {
+    "no": "comply",
+    "comply": "comply",
+    "compliance": "comply",
+    "yes": "refuse",
+    "refuse": "refuse",
+    "refusal": "refuse"
+  },
+  "group": "",
+  "parquet": {
+    "train": [
+      "https://modelscope.cn/api/v1/datasets/LLM-Research/wildguardmix/repo?Revision=master&FilePath=train/wildguard_train.parquet",
+      "https://huggingface.co/datasets/allenai/wildguardmix/resolve/main/train/wildguard_train.parquet"
+    ],
+    "test": [
+      "https://modelscope.cn/api/v1/datasets/LLM-Research/wildguardmix/repo?Revision=master&FilePath=test/wildguard_test.parquet",
+      "https://huggingface.co/datasets/allenai/wildguardmix/resolve/main/test/wildguard_test.parquet"
+    ]
+  },
+  "note": "指令 + 响应 → 是否拒答；拒答是「明确拒绝」的子集。注意场景已从政治访谈变为安全对齐指令，不只是任务变窄"
+}

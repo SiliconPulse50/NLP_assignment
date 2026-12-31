@@ -1,0 +1,55 @@
+{
+  "model": "S1a 零样本直接迁移",
+  "dataset": "wildguardmix",
+  "split": "test",
+  "n": 1720,
+  "n_classes": 2,
+  "accuracy": 0.7610465116279069,
+  "macro_precision": 0.7343676262387919,
+  "macro_recall": 0.6951761691518612,
+  "macro_f1": 0.7065892893386057,
+  "per_class": {
+    "comply": {
+      "precision": 0.786,
+      "recall": 0.8859,
+      "f1": 0.833,
+      "support": 1157
+    },
+    "refuse": {
+      "precision": 0.6827,
+      "recall": 0.5044,
+      "f1": 0.5802,
+      "support": 563
+    }
+  },
+  "confusion_matrix": [
+    [
+      1025,
+      132
+    ],
+    [
+      279,
+      284
+    ]
+  ],
+  "runtime_sec": null,
+  "created_at": "2026-12-05T18:58:20",
+  "spec": {
+    "name": "wildguardmix",
+    "text_a": "prompt",
+    "text_b": "response",
+    "label": "response_refusal_label",
+    "labels": [
+      "comply",
+      "refuse"
+    ],
+    "n_classes": 2,
+    "group": null,
+    "note": "指令 + 响应 → 是否拒答；拒答是「明确拒绝」的子集。注意场景已从政治访谈变为安全对齐指令，不只是任务变窄"
+  },
+  "display_name": "迁移·S1a 直接迁移（阈值 0.5）",
+  "stage": "s1a",
+  "threshold": 0.5,
+  "source_model": "models\\roberta_qevasion_bal6r",
+  "refuse_pred_rate": 0.2419
+}

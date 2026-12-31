@@ -1,0 +1,113 @@
+{
+  "model": "roberta-base（微调·bal6r_rerun）",
+  "split": {
+    "train": 3269,
+    "dev": 179,
+    "test": 308
+  },
+  "n": 308,
+  "accuracy": 0.6266233766233766,
+  "macro_precision": 0.5543946700573207,
+  "macro_recall": 0.6405522813129505,
+  "macro_f1": 0.5810425432445068,
+  "per_class": {
+    "Clear Reply": {
+      "precision": 0.4476,
+      "recall": 0.5949,
+      "f1": 0.5109,
+      "support": 79
+    },
+    "Ambivalent": {
+      "precision": 0.7831,
+      "recall": 0.6311,
+      "f1": 0.6989,
+      "support": 206
+    },
+    "Clear Non-Reply": {
+      "precision": 0.4324,
+      "recall": 0.6957,
+      "f1": 0.5333,
+      "support": 23
+    }
+  },
+  "confusion_matrix": [
+    [
+      47,
+      29,
+      3
+    ],
+    [
+      58,
+      130,
+      18
+    ],
+    [
+      0,
+      7,
+      16
+    ]
+  ],
+  "runtime_sec": 334.7,
+  "created_at": "2026-12-05T17:21:22",
+  "best_epoch": 6,
+  "dev_macro_f1": 0.5285,
+  "train_curve": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0774,
+      "dev_loss": 1.2301,
+      "dev_macro_f1": 0.2428,
+      "sec": 55.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8701,
+      "dev_loss": 0.8512,
+      "dev_macro_f1": 0.4413,
+      "sec": 55.3
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7394,
+      "dev_loss": 0.8133,
+      "dev_macro_f1": 0.4922,
+      "sec": 54.4
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.645,
+      "dev_loss": 0.8404,
+      "dev_macro_f1": 0.4931,
+      "sec": 55.7
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5566,
+      "dev_loss": 0.8745,
+      "dev_macro_f1": 0.502,
+      "sec": 58.1
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5003,
+      "dev_loss": 0.8579,
+      "dev_macro_f1": 0.5285,
+      "sec": 54.2
+    }
+  ],
+  "truncation_rate": 0.306,
+  "config": {
+    "model": "roberta-base",
+    "max_len": 384,
+    "batch_size": 16,
+    "grad_accum": 2,
+    "epochs": 6,
+    "lr": 2e-05,
+    "optimizer": "AdamW(wd=0.01)",
+    "scheduler": "linear warmup 10%",
+    "amp": "bf16",
+    "class_weight": "balanced",
+    "dev_split": "12% 按 title 分组",
+    "seed": 42
+  }
+}

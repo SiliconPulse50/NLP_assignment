@@ -1,0 +1,25 @@
+# 复现所需依赖（本机实测版本见每行注释）
+# 安装：python -m pip install -r requirements.txt
+
+# ---- 全流程必需 ----
+pandas>=2.0                # 实测 3.1.2
+numpy>=1.24                # 实测 2.5.5
+pyarrow>=14.0              # 读取 parquet
+scikit-learn>=1.3          # 实测 1.9.1；TF-IDF、逻辑回归、bootstrap 评估
+matplotlib>=3.7            # 出图
+
+# ---- 第 3 步：冻结句向量（E5）----
+torch>=2.7                 # 实测 2.11.0+cu128
+sentence-transformers>=3.0 # intfloat/e5-small-v2
+
+# ---- 第 4 步：RoBERTa 微调 ----
+transformers>=4.40         # 实测 5.25.1
+accelerate>=0.30           # 可选，未使用时也能跑
+
+# ---- 注意 ----
+# torch 不要用普通 PyPI 源装：RTX 50 系（如 5060）需要 cu128 轮子，否则报
+# "no kernel image is available"。正确命令：
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+# 详见《复现说明.md》第一节。
+#
+# 首次运行需联网下载数据与预训练权重；之后可设 HF_HUB_OFFLINE=1 走本地缓存。

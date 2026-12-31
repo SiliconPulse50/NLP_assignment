@@ -1,0 +1,84 @@
+{
+  "model": "S2 目标域适配训练",
+  "dataset": "wildguardmix",
+  "split": "test",
+  "n": 1720,
+  "n_classes": 2,
+  "accuracy": 0.8819767441860465,
+  "macro_precision": 0.8643475808057344,
+  "macro_recall": 0.9045220151951747,
+  "macro_f1": 0.8743022743022744,
+  "per_class": {
+    "comply": {
+      "precision": 0.9828,
+      "recall": 0.8392,
+      "f1": 0.9054,
+      "support": 1157
+    },
+    "refuse": {
+      "precision": 0.7459,
+      "recall": 0.9698,
+      "f1": 0.8432,
+      "support": 563
+    }
+  },
+  "confusion_matrix": [
+    [
+      971,
+      186
+    ],
+    [
+      17,
+      546
+    ]
+  ],
+  "runtime_sec": 438.0,
+  "created_at": "2026-12-05T19:05:55",
+  "spec": {
+    "name": "wildguardmix",
+    "text_a": "prompt",
+    "text_b": "response",
+    "label": "response_refusal_label",
+    "labels": [
+      "comply",
+      "refuse"
+    ],
+    "n_classes": 2,
+    "group": null,
+    "note": "指令 + 响应 → 是否拒答；拒答是「明确拒绝」的子集。注意场景已从政治访谈变为安全对齐指令，不只是任务变窄"
+  },
+  "display_name": "迁移·S2 适配后训练",
+  "stage": "s2",
+  "best_epoch": 3,
+  "dev_macro_f1": 0.9677,
+  "train_curve": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2125,
+      "dev_macro_f1": 0.9542,
+      "sec": 137.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0895,
+      "dev_macro_f1": 0.9604,
+      "sec": 274.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0392,
+      "dev_macro_f1": 0.9677,
+      "sec": 411.9
+    }
+  ],
+  "init_from": "roberta_qevasion_bal6r",
+  "config": {
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch": 16,
+    "max_len": 384,
+    "class_weight": "balanced",
+    "seed": 42,
+    "dev_split": "按 group 分组 12%"
+  }
+}
